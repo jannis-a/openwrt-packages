@@ -3,9 +3,9 @@ include $(TOPDIR)/rules.mk
 PKG_NAME:=vmagent
 # Renovate updates these three lines together (renovate.json5): new version,
 # release reset to 1, hash from the release's checksum file.
-PKG_VERSION:=1.156.0
-PKG_RELEASE:=3
-PKG_HASH:=1a8e4ed55df2a59d5cd03056213f50d293d4fab029e38dd960597362d92cf176
+PKG_VERSION:=1.158.0
+PKG_RELEASE:=1
+PKG_HASH:=f7f397cc13a1e7da64acf979ee78efd446d87ecc9a3988451317c3481c590b72
 
 # The static vmagent-prod from the VictoriaMetrics vmutils release, not built
 # from source: VictoriaMetrics needs a newer Go than the packages feed's
